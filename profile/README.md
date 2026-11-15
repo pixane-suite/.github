@@ -1,0 +1,25 @@
+<p align="center"><img src="suite-pixane.png" width="120" alt="Suite Pixane"></p>
+
+<h1 align="center">Suite Pixane</h1>
+
+<p align="center"><b>Des logiciels de création gratuits pour Windows, qui se ressemblent et partagent le même moteur IA, qui tourne entièrement sur votre PC.</b><br>
+<i>Free creative software for Windows, with a common look and the same AI engine, running entirely on your PC.</i></p>
+
+| | Logiciel / Program | État / Status |
+|:---:|---|---|
+| <img src="pixane-photo.png" width="56"> | **[Pixane Photo](https://github.com/pixane-suite/photo)** — retouche photo avec IA / photo editing with AI | ✅ [Télécharger / Download](https://github.com/pixane-suite/photo/releases/latest) |
+| <img src="pixane-video.png" width="56"> | **Pixane Video** — montage vidéo / video editing | 🛠️ en préparation / in preparation |
+| <img src="pixane-vector.png" width="56"> | **Pixane Vector** — dessin vectoriel, logos / vector drawing, logos | 💡 prévu / planned |
+| <img src="pixane-page.png" width="56"> | **Pixane Page** — mise en page / page layout | 💡 prévu / planned |
+| <img src="pixane-audio.png" width="56"> | **Pixane Audio** — son, voix, musique / sound, voice, music | 💡 prévu / planned |
+| <img src="pixane-motion.png" width="56"> | **Pixane Motion** — animation et effets / animation and effects | 💡 prévu / planned |
+
+**Pas d'abonnement, pas de compte, rien n'est envoyé sur Internet.** Interface en français et en anglais.
+*No subscription, no account, nothing is sent over the Internet. French and English interface.*
+
+<p align="center"><img src="licence-pixane.png" width="420" alt="Licence Pixane : gratuit, non commercial, modifiable"></p>
+
+Tous les logiciels de la suite sont publiés sous la **Licence Pixane 1.3** : gratuits, non commerciaux, modifiables en gardant le nom de l'auteur et la même licence.
+*All programs of the suite are published under the **Pixane Licence 1.3**: free of charge, non-commercial, may be modified while keeping the author's name and the same licence.*
+
+© 2026 Georges Christophe (chrypox) — admin@chrypox.be
