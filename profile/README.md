@@ -9,10 +9,10 @@
 |:---:|---|---|
 | <img src="pixane-photo.png" width="56"> | **[Pixane Photo](https://github.com/pixane-suite/photo)** — retouche photo avec IA / photo editing with AI | ✅ [Télécharger / Download](https://github.com/pixane-suite/photo/releases/latest) |
 | <img src="pixane-video.png" width="56"> | **Pixane Video** — montage vidéo / video editing | 🛠️ en préparation / in preparation |
-| <img src="pixane-vector.png" width="56"> | **Pixane Vector** — dessin vectoriel, logos / vector drawing, logos | 💡 prévu / planned |
-| <img src="pixane-page.png" width="56"> | **Pixane Page** — mise en page / page layout | 💡 prévu / planned |
-| <img src="pixane-audio.png" width="56"> | **Pixane Audio** — son, voix, musique / sound, voice, music | 💡 prévu / planned |
-| <img src="pixane-motion.png" width="56"> | **Pixane Motion** — animation et effets / animation and effects | 💡 prévu / planned |
+| <img src="pixane-vector.png" width="56"> | **Pixane Vector** — dessin vectoriel, logos / vector drawing, logos | 💭 idée / idea |
+| <img src="pixane-page.png" width="56"> | **Pixane Page** — mise en page / page layout | 💭 idée / idea |
+| <img src="pixane-audio.png" width="56"> | **Pixane Audio** — son, voix, musique / sound, voice, music | 💭 idée / idea |
+| <img src="pixane-motion.png" width="56"> | **Pixane Motion** — animation et effets / animation and effects | 💭 idée / idea |
 
 **Pas d'abonnement, pas de compte, rien n'est envoyé sur Internet.** Interface en français et en anglais.
 *No subscription, no account, nothing is sent over the Internet. French and English interface.*
