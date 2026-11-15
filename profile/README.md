@@ -22,4 +22,6 @@
 Tous les logiciels de la suite sont publiés sous la **Licence Pixane 1.3** : gratuits, non commerciaux, modifiables en gardant le nom de l'auteur et la même licence.
 *All programs of the suite are published under the **Pixane Licence 1.3**: free of charge, non-commercial, may be modified while keeping the author's name and the same licence.*
 
+[Règle de conduite / Code of conduct](https://github.com/pixane-suite/.github/blob/main/CODE_OF_CONDUCT.md) · [Sécurité / Security](https://github.com/pixane-suite/.github/blob/main/SECURITY.md)
+
 © 2026 Georges Christophe (chrypox) — admin@chrypox.be
