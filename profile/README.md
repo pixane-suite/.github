@@ -8,7 +8,7 @@
 | | Logiciel / Program | État / Status |
 |:---:|---|---|
 | <img src="pixane-photo.png" width="56"> | **[Pixane Photo](https://github.com/pixane-suite/photo)** — retouche photo avec IA / photo editing with AI | ✅ [Télécharger / Download](https://github.com/pixane-suite/photo/releases/latest) |
-| <img src="pixane-video.png" width="56"> | **Pixane Video** — montage vidéo / video editing | 🛠️ en préparation / in preparation |
+| <img src="pixane-video.png" width="56"> | **[Pixane Video](https://github.com/pixane-suite/video)** — montage vidéo avec IA / video editing with AI | 🛠️ version en cours, non finie / work in progress — [Télécharger / Download](https://github.com/pixane-suite/video/releases) |
 | <img src="pixane-vector.png" width="56"> | **Pixane Vector** — dessin vectoriel, logos / vector drawing, logos | 💭 idée / idea |
 | <img src="pixane-page.png" width="56"> | **Pixane Page** — mise en page / page layout | 💭 idée / idea |
 | <img src="pixane-audio.png" width="56"> | **Pixane Audio** — son, voix, musique / sound, voice, music | 💭 idée / idea |
