@@ -2,12 +2,13 @@
 
 <h1 align="center">Suite Pixane</h1>
 
-<p align="center"><b>Des logiciels de création gratuits pour Windows, qui se ressemblent et partagent le même moteur IA, qui tourne entièrement sur votre PC.</b><br>
-<i>Free creative software for Windows, with a common look and the same AI engine, running entirely on your PC.</i></p>
+<p align="center"><b>Des logiciels de création gratuits pour Windows et tablette Android, qui se ressemblent, avec une IA qui tourne entièrement sur votre appareil.</b><br>
+<i>Free creative software for Windows and Android tablets, with a common look and an AI that runs entirely on your device.</i></p>
 
 | | Logiciel / Program | État / Status |
 |:---:|---|---|
 | <img src="pixane-photo.png" width="56"> | **[Pixane Photo](https://github.com/pixane-suite/photo)** — retouche photo avec IA / photo editing with AI | ✅ [Télécharger / Download](https://github.com/pixane-suite/photo/releases/latest) |
+| <img src="pixane-photo.png" width="56"> | **[Pixane Photo pour tablette Android](https://github.com/pixane-suite/photo-android)** — retouche, dessin et IA au stylet / photo editing, drawing and AI with a pen | 🛠️ première version, en cours / first version, in progress — [Télécharger / Download](https://github.com/pixane-suite/photo-android/releases) |
 | <img src="pixane-video.png" width="56"> | **[Pixane Video](https://github.com/pixane-suite/video)** — montage vidéo avec IA / video editing with AI | 🛠️ version en cours, non finie / work in progress — [Télécharger / Download](https://github.com/pixane-suite/video/releases) |
 | <img src="pixane-vector.png" width="56"> | **Pixane Vector** — dessin vectoriel, logos / vector drawing, logos | 💭 idée / idea |
 | <img src="pixane-page.png" width="56"> | **Pixane Page** — mise en page / page layout | 💭 idée / idea |
