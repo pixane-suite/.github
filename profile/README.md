@@ -18,6 +18,10 @@
 **Pas d'abonnement, pas de compte, rien n'est envoyé sur Internet.** Interface en français et en anglais.
 *No subscription, no account, nothing is sent over the Internet. French and English interface.*
 
+> **« Je ne suis pas développeur : c'est une IA qui a tapé l'essentiel du code, moi j'ai donné les idées. Si ça ne vous convient pas, à vous de vibe coder la vôtre ! »**
+>
+> *"I am not a developer: an AI typed most of the code, I came up with the ideas. If that does not suit you, go ahead and vibe code your own!"*
+
 <p align="center"><img src="licence-pixane.png" width="420" alt="Licence Pixane : gratuit, non commercial, modifiable"></p>
 
 Tous les logiciels de la suite sont publiés sous la **Licence Pixane 1.3** : gratuits, non commerciaux, modifiables en gardant le nom de l'auteur et la même licence.
