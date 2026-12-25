@@ -18,6 +18,9 @@
 **Pas d'abonnement, pas de compte, rien n'est envoyé sur Internet.** Interface en français et en anglais.
 *No subscription, no account, nothing is sent over the Internet. French and English interface.*
 
+**L'IA travaille sur votre appareil, pas en ligne dans le cloud.** Un service payant, qui calcule sur de gros serveurs, sera souvent plus rapide : un peu d'attente, c'est le compromis que Pixane vous propose. En échange, c'est gratuit et vos photos et vidéos restent chez vous. Plus votre appareil est puissant, plus le travail va vite ; dans Pixane Photo pour Windows, le résultat peut aussi être meilleur.
+*The AI works on your device, not online in the cloud. A paid service, computing on large servers, will often be faster: a little waiting is the trade-off Pixane offers you. In return, it is free and your photos and videos stay with you. The more powerful your device, the faster the work; in Pixane Photo for Windows, the result can also be better.*
+
 > **« Je ne suis pas développeur : c'est une IA qui a tapé l'essentiel du code, moi j'ai donné les idées. Si ça ne vous convient pas, à vous de vibe coder la vôtre ! »**
 >
 > *"I am not a developer: an AI typed most of the code, I came up with the ideas. If that does not suit you, go ahead and vibe code your own!"*
